@@ -1,4 +1,9 @@
-{ inputs, lib, ... }:
+{
+  inputs,
+  den,
+  lib,
+  ...
+}:
 
 {
   imports = [
@@ -11,6 +16,7 @@
   systems = [ "x86_64-linux" ];
 
   den.schema.user.classes = lib.mkDefault [ "homeManager" ];
+  den.schema.host.includes = [ den.batteries.mutual-provider ];
 
   flake-file = {
     description = "Brye's NixOS";

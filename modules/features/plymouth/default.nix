@@ -7,8 +7,6 @@
     { pkgs, ... }:
     {
       boot = {
-        initrd.verbose = false;
-        initrd.systemd.enable = true;
         consoleLogLevel = 3;
         kernelParams = [
           "quiet"
