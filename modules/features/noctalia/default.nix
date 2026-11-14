@@ -34,6 +34,8 @@
           "steam"
           "Bitwarden_status_icon_1"
           "Discord_status_icon_1"
+          "Battle.net"
+          "Stremio"
         ];
       in
       {

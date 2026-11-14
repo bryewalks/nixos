@@ -8,6 +8,11 @@
   inputs = {
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
 
+    battlenet-umu = {
+      url = "github:jacobjdowning/battlenet-umu";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+
     den.url = "github:denful/den";
 
     disko = {
@@ -52,6 +57,11 @@
     };
 
     nix-cachyos-kernel.url = "github:xddxdd/nix-cachyos-kernel/release";
+
+    nix-warcraft = {
+      url = "github:raccube/nix-warcraft";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
 
     nixdatifier = {
       url = "github:Muddyblack/nixdatifier";
