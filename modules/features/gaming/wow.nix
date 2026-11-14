@@ -22,6 +22,23 @@
     let
       prefix = "${config.home.homeDirectory}/Games/battlenet-umu";
       wowDir = "Program Files (x86)/World of Warcraft/_forever_";
+
+      # Since Questie 12.0.0 the quest database ships as a separate mandatory
+      # addon; nix-warcraft's wow-addons set doesn't package it yet.
+      questiedb = pkgs.stdenvNoCC.mkDerivation {
+        pname = "questiedb";
+        version = "1.1.1";
+        src = pkgs.fetchurl {
+          url = "https://github.com/Questie/QuestieDB/releases/download/v1.1.1/QuestieDB-1.1.1-Forever.zip";
+          sha256 = "0naypgpqlmszi3k9vq4nbyfn82dzhcc0cvfv1fj7yj8yhs6i29r5";
+        };
+        nativeBuildInputs = [ pkgs.unzip ];
+        dontUnpack = true;
+        installPhase = ''
+          mkdir -p "$out"
+          unzip -q "$src" -d "$out"
+        '';
+      };
     in
     {
       imports = [
@@ -50,8 +67,10 @@
 
           addonPackages = [
             pkgs.wow-addons.questie # leveling: quest markers + mob/item locations
+            questiedb # required by Questie 12.0.0+, not yet in nix-warcraft
             pkgs.wow-addons.auctionator # QoL: auction house UI
             pkgs.wow-addons.baganator # QoL: unified bag view
+            pkgs.wow-addons.syndicator # QoL: cross-character bag/bank/currency tracking
           ];
         };
       };
