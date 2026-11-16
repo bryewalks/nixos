@@ -39,6 +39,39 @@
           unzip -q "$src" -d "$out"
         '';
       };
+
+      # Not in nix-warcraft's wow-addons set; packaged release zip from GitHub.
+      daylightui = pkgs.stdenvNoCC.mkDerivation {
+        pname = "daylightui";
+        version = "1.8.2";
+        src = pkgs.fetchurl {
+          url = "https://github.com/dayightt/DaylightUI/releases/download/v1.8.2/DaylightUI-v1.8.2-forever.zip";
+          sha256 = "065n4kfh5ja46w7filgizdbjklbhs280pp0sl9sy4ajd33nf4bx3";
+        };
+        nativeBuildInputs = [ pkgs.unzip ];
+        dontUnpack = true;
+        installPhase = ''
+          mkdir -p "$out"
+          unzip -q "$src" -d "$out"
+        '';
+      };
+
+      # Not in nix-warcraft's wow-addons set; CurseForge has no source repo, so
+      # this fetches the file CDN URL directly (found via the CurseForge file page).
+      layerswap = pkgs.stdenvNoCC.mkDerivation {
+        pname = "layerswap";
+        version = "1.14.25";
+        src = pkgs.fetchurl {
+          url = "https://mediafilez.forgecdn.net/files/9629/732/LayerSwap-1.14.25.zip";
+          sha256 = "0bbf8x1bhih3wmdph4f92fxn2zz9bqfqsv8c127r56fzwd6y8lrp";
+        };
+        nativeBuildInputs = [ pkgs.unzip ];
+        dontUnpack = true;
+        installPhase = ''
+          mkdir -p "$out"
+          unzip -q "$src" -d "$out"
+        '';
+      };
     in
     {
       imports = [
@@ -71,6 +104,8 @@
             pkgs.wow-addons.auctionator # QoL: auction house UI
             pkgs.wow-addons.baganator # QoL: unified bag view
             pkgs.wow-addons.syndicator # QoL: cross-character bag/bank/currency tracking
+            daylightui # full UI replacement, not in nix-warcraft
+            layerswap # QoL: layer swapping, not in nix-warcraft
           ];
         };
       };
