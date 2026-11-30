@@ -48,30 +48,30 @@
       # addon; nix-warcraft's wow-addons set doesn't package it yet.
       questiedb = fetchZipAddon {
         pname = "questiedb";
-        version = "1.1.4";
-        url = "https://github.com/Questie/QuestieDB/releases/download/v1.1.4/QuestieDB-1.1.4-Forever.zip";
-        sha256 = "0v28hlln5d7q7rf4sg7l4pgp68gbs0zxpbdv8ndripi5lkahwmkp";
+        version = "1.1.7";
+        url = "https://github.com/Questie/QuestieDB/releases/download/v1.1.7/QuestieDB-1.1.7-Forever.zip";
+        sha256 = "0wg10jnxvjps78fp2jwqkq1sf4dxp8rm4xxqfsc7rb6m35jf6sji";
       };
 
       daylightui = fetchZipAddon {
         pname = "daylightui";
-        version = "2.2.3";
-        url = "https://github.com/dayightt/DaylightUI/releases/download/v2.2.3/DaylightUI-v2.2.3-forever.zip";
-        sha256 = "0hxrrv1d2nb79m9dkk5kw45fcncdlgh3vq5ysdf50v64rdkpwg6b";
+        version = "2.3.0";
+        url = "https://github.com/dayightt/DaylightUI/releases/download/v2.3.0/DaylightUI-v2.3.0-forever.zip";
+        sha256 = "0b5cw45ma4yz5zni1b5b95b1xngm3rsczw0fhsqvv48cw02x7y03";
       };
 
-      layerswap = fetchZipAddon {
-        pname = "layerswap";
-        version = "1.14.45";
-        url = "https://mediafilez.forgecdn.net/files/9739/878/LayerSwap-1.14.45.zip";
-        sha256 = "1w65if8ncw8l62prjbw0njffm9my1abg1zvb8gs3ikchmfial5gz";
+      layeranarchy = fetchZipAddon {
+        pname = "layeranarchy";
+        version = "0.2.0";
+        url = "https://mediafilez.forgecdn.net/files/9823/475/LayerAnarchy-v0.2.0-forever.zip";
+        sha256 = "1yifl2fq6gqaz9fb9r2s424a30b30wzrnsi5jj181cy0290a3rgb";
       };
 
       foreverlevelingbis = fetchZipAddon {
         pname = "foreverlevelingbis";
-        version = "1.4.6";
-        url = "https://mediafilez.forgecdn.net/files/9761/462/ForeverLevelingBiS-v1.4.6-forever.zip";
-        sha256 = "0hy22pgigcms5s7fx8cp28wms3ck2nq57rf0396m7c7927hkx4ic";
+        version = "1.6.1";
+        url = "https://mediafilez.forgecdn.net/files/9819/422/ForeverLevelingBiS-v1.6.1-forever.zip";
+        sha256 = "1mzn5b72scjk3bsi5vrm9kvlrlgjf3r1rr0jc5i3zdk5zykys9ak";
       };
 
       disenchantbuddy = fetchZipAddon {
@@ -83,16 +83,16 @@
 
       lfgforever = fetchZipAddon {
         pname = "lfgforever";
-        version = "2.5.0";
-        url = "https://mediafilez.forgecdn.net/files/9747/838/LFGForever.zip";
-        sha256 = "1rvg0sikww2aqr3jxd4zp6vv4pav43mivn3hifkl68xd9mn3lwjq";
+        version = "0.2.0";
+        url = "https://mediafilez.forgecdn.net/files/9796/7/LFGForever-0.2.0-forever.zip";
+        sha256 = "1ni7rqsql5vpavd6d6fpabcwnrks7iqyfhqq0jhzvxz3nw6m102f";
       };
 
       foreverrecipes = fetchZipAddon {
         pname = "foreverrecipes";
-        version = "2.1.1";
-        url = "https://mediafilez.forgecdn.net/files/9756/810/forever-recipes-2.1.1.zip";
-        sha256 = "05wlqkyhibqj5xxmzy94kj74nrbq3l3vgav8pzsaw3r5pdacz5hs";
+        version = "2.4.0";
+        url = "https://mediafilez.forgecdn.net/files/9820/753/forever-recipes-2.4.0.zip";
+        sha256 = "1xalc4rqvkflyia6wpy2ql80hjrmdx0m22bnwllmyf40p6n4rjhi";
       };
 
       cheapupgrades = fetchZipAddon {
@@ -134,7 +134,7 @@
             pkgs.wow-addons.baganator # QoL: unified bag view
             pkgs.wow-addons.syndicator # QoL: cross-character bag/bank/currency tracking
             daylightui # full UI replacement, not in nix-warcraft
-            layerswap # QoL: layer swapping, not in nix-warcraft
+            layeranarchy # QoL: layer swapping across all layer networks, not in nix-warcraft
             foreverlevelingbis # leveling: best-in-slot gear advisor, not in nix-warcraft
             disenchantbuddy # QoL: disenchant value overlay, not in nix-warcraft
             lfgforever # QoL: group finder/LFG tool, not in nix-warcraft
