@@ -37,6 +37,7 @@ in
           stylix = {
             enable = true;
             autoEnable = false;
+            enableReleaseChecks = false;
             polarity = "dark";
             fonts = {
               monospace = {
