@@ -48,30 +48,30 @@
       # addon; nix-warcraft's wow-addons set doesn't package it yet.
       questiedb = fetchZipAddon {
         pname = "questiedb";
-        version = "1.1.10";
-        url = "https://github.com/Questie/QuestieDB/releases/download/v1.1.10/QuestieDB-1.1.10-Forever.zip";
-        sha256 = "1x0zgr8bj8c45p5h4ar3r4gj1w8nrp1b2k61zyx4miwkbz6302xi";
+        version = "1.1.13";
+        url = "https://github.com/Questie/QuestieDB/releases/download/v1.1.13/QuestieDB-1.1.13-Forever.zip";
+        sha256 = "01ac782c3gjs2qjrmx80zwfpcvcm591rmhnj07gmxs32rihcz98w";
       };
 
       daylightui = fetchZipAddon {
         pname = "daylightui";
-        version = "2.6";
-        url = "https://github.com/dayightt/DaylightUI/releases/download/v2.6/DaylightUI-v2.6-forever.zip";
-        sha256 = "1yc5nchs0v0nzc5jlzgi81icj9zrbw6g6isqcvqk1xwr8g9g1nsl";
+        version = "2.8.2";
+        url = "https://github.com/dayightt/DaylightUI/releases/download/v2.8.2/DaylightUI-v2.8.2-forever.zip";
+        sha256 = "16iq2f3ka4i799myvr2cc5bz5d6iqmj8nf2bhlvkvgy53jm55gl9";
       };
 
       layeranarchy = fetchZipAddon {
         pname = "layeranarchy";
-        version = "0.2.5";
-        url = "https://mediafilez.forgecdn.net/files/9919/683/LayerAnarchy-v0.2.5-forever.zip";
-        sha256 = "1spd0k9x2haz5k5m54f731ygx4c2z89v9hws0caj0s6kbcj6imvc";
+        version = "0.2.7";
+        url = "https://mediafilez.forgecdn.net/files/10179/991/LayerAnarchy-v0.2.7-forever.zip";
+        sha256 = "16vfmcs0dr10vq6m97s3jms1hrg7pm6fbn9afijzjm5hyr5np5ph";
       };
 
       foreverlevelingbis = fetchZipAddon {
         pname = "foreverlevelingbis";
-        version = "1.10.1";
-        url = "https://mediafilez.forgecdn.net/files/9971/675/ForeverLevelingBiS-v1.10.1-forever.zip";
-        sha256 = "12606dmf5s90nwylxxvbf1slmxyhg476hbmm1763kykl9cjfivks";
+        version = "1.15.0";
+        url = "https://mediafilez.forgecdn.net/files/10172/169/ForeverLevelingBiS-v1.15.0-forever.zip";
+        sha256 = "0q1x8plkbpp54lhbqgy9r4kwjvw380wcbpg1g3i8x5rhip435cbr";
       };
 
       disenchantbuddy = fetchZipAddon {
@@ -90,16 +90,16 @@
 
       foreverrecipes = fetchZipAddon {
         pname = "foreverrecipes";
-        version = "2.4.0";
-        url = "https://mediafilez.forgecdn.net/files/9820/753/forever-recipes-2.4.0.zip";
-        sha256 = "1xalc4rqvkflyia6wpy2ql80hjrmdx0m22bnwllmyf40p6n4rjhi";
+        version = "2.12.0";
+        url = "https://mediafilez.forgecdn.net/files/10188/870/forever-recipes-2.12.0.zip";
+        sha256 = "1jk8rwwmxkhvflbspaxfniamr42s9i9sk9bzz3ycsaq89b5niada";
       };
 
       cheapupgrades = fetchZipAddon {
         pname = "cheapupgrades";
-        version = "0.18.18";
-        url = "https://mediafilez.forgecdn.net/files/9968/792/CheapUpgrades-0.18.18.zip";
-        sha256 = "0mzw74vp7nh9vddpx0k9m2cq2p3lc5d7s9agim2z8q8wkwj0h63p";
+        version = "0.18.22";
+        url = "https://mediafilez.forgecdn.net/files/10145/777/CheapUpgrades-0.18.22.zip";
+        sha256 = "1kdkm6wx6nzhamiq4584vhwwh66vw99i69h9dw26pims26sis281";
       };
     in
     {
