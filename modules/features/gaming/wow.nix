@@ -101,6 +101,13 @@
         url = "https://mediafilez.forgecdn.net/files/10145/777/CheapUpgrades-0.18.22.zip";
         sha256 = "1kdkm6wx6nzhamiq4584vhwwh66vw99i69h9dw26pims26sis281";
       };
+
+      gearwarden = fetchZipAddon {
+        pname = "gearwarden";
+        version = "0.2.4";
+        url = "https://mediafilez.forgecdn.net/files/10169/563/GearWarden-0.2.4.zip";
+        sha256 = "1p2ircq6538yjgfpgz08s88bccfp413vzr2as9vs878zd6i11w18";
+      };
     in
     {
       imports = [
@@ -140,6 +147,7 @@
             lfgforever # QoL: group finder/LFG tool, not in nix-warcraft
             foreverrecipes # QoL: recipe/profession helper, not in nix-warcraft
             cheapupgrades # QoL: gear upgrade/loot value scoring, not in nix-warcraft
+            gearwarden # QoL: equipment set swapping, not in nix-warcraft
           ];
         };
       };

@@ -124,11 +124,11 @@
     },
     "den": {
       "locked": {
-        "lastModified": 1796863620,
-        "narHash": "sha256-vht4rYaZglXIQoZeKWKlbLVju+ZpKL0vhCk1D0ZXZWA=",
+        "lastModified": 1796967191,
+        "narHash": "sha256-H4BaikmDCUF7RIGjeP88sNuxS3vepFL3RQc3ush2th8=",
         "owner": "denful",
         "repo": "den",
-        "rev": "69269f94b2c9fabb1bb5ffefe9bbd3443a2a86b3",
+        "rev": "77802391d488bf01bf36b1710ac7f62fc180e476",
         "type": "github"
       },
       "original": {
@@ -956,11 +956,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796904642,
-        "narHash": "sha256-cKMFZpIJ3UK657SWyHE9N01ij+OZOz1z2nc7xyPOj+s=",
+        "lastModified": 1796965750,
+        "narHash": "sha256-0etfuHyln2UP9exnhZTN5XPKlvGmiScZfss6zsb22ow=",
         "owner": "natsukium",
         "repo": "mcp-servers-nix",
-        "rev": "2fa3b879cdd0530c4ef63db171d577d918895461",
+        "rev": "120a121ace4620c4650d3d4fb6dde67af75b56ef",
         "type": "github"
       },
       "original": {
@@ -998,11 +998,11 @@
         "proton-ge-nix": "proton-ge-nix"
       },
       "locked": {
-        "lastModified": 1796832119,
-        "narHash": "sha256-APggh77Wcn0ZLu2HhPIx1ItKBwnE9/YW39ww7mqMaGU=",
+        "lastModified": 1796924939,
+        "narHash": "sha256-e6H3whaRmfQx1oPMh0CDOmEhkAJBi/Yf80j+srnp/KQ=",
         "owner": "raccube",
         "repo": "nix-warcraft",
-        "rev": "9a9fc3267eca79b9f01ed736255c437e39d7921b",
+        "rev": "76b201eb78627629eec81833a05ba3ec9c0619a0",
         "type": "github"
       },
       "original": {
