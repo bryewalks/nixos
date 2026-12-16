@@ -11,7 +11,7 @@
     inputs.nixpkgs.follows = "nixpkgs";
   };
 
-  den.aspects.gaming.includes = [ den.aspects.wow ];
+  # den.aspects.gaming.includes = [ den.aspects.wow ];
 
   den.aspects.wow.nixos = {
     nixpkgs.overlays = [ inputs.nix-warcraft.overlays.default ];
